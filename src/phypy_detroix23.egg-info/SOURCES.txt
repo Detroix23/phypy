@@ -1,0 +1,11 @@
+LICENSE.md
+README.md
+pyproject.toml
+src/differentiation/__init__.py
+src/differentiation/__main__.py
+src/phypy_detroix23.egg-info/PKG-INFO
+src/phypy_detroix23.egg-info/SOURCES.txt
+src/phypy_detroix23.egg-info/dependency_links.txt
+src/phypy_detroix23.egg-info/requires.txt
+src/phypy_detroix23.egg-info/top_level.txt
+src/regression/__init__.py

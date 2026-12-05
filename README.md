@@ -5,7 +5,7 @@ Approximate differential equations results by graphing:
 
 Using `python`: `matplotlib` & `numpy`.
 
-## Examples.
+## Examples (_c.f_ branch : `old-differentiation`).
 Euler's approximations:
 - Logistic equation 
 $$x' = x (1.0 - x)$$

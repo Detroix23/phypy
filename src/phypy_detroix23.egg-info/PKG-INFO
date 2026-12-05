@@ -1,10 +1,10 @@
 Metadata-Version: 2.4
-Name: differentiation_detroix23
-Version: 0.1.0
+Name: phypy_detroix23
+Version: 2.0.0
 Summary: Graph differential equation solutions and approximations.
 Author-email: Detroix23 <detroix23@gmail.com>
 License-Expression: CC-BY-4.0
-Project-URL: Repository, https://github.com/Detroix23/
+Project-URL: Repository, https://github.com/Detroix23/phypy
 Classifier: Programming Language :: Python :: 3
 Classifier: Operating System :: OS Independent
 Classifier: Natural Language :: English
@@ -22,7 +22,7 @@ Approximate differential equations results by graphing:
 
 Using `python`: `matplotlib` & `numpy`.
 
-## Examples.
+## Examples (_c.f_ branch : `old-differentiation`).
 Euler's approximations:
 - Logistic equation 
 $$x' = x (1.0 - x)$$
@@ -30,8 +30,5 @@ $$x' = x (1.0 - x)$$
 
 Vector field:
 - Prey-predator 
-$$ 
-x' = (1.0 - y) * x + 2.0 \newline
-y' = y * (x - 1.0) - 2.0
-$$
+$$x' = (1.0 - y) * x + 2.0 \land y' = y * (x - 1.0) - 2.0$$
 ![Preys-predator 1](docs/VectorField_Spiral1.png)

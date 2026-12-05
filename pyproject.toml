@@ -1,6 +1,6 @@
 [project]
-name = "differentiation_detroix23"
-version = "0.1.0"
+name = "phypy_detroix23"
+version = "2.0.0"
 description = "Graph differential equation solutions and approximations."
 authors = [
     { name="Detroix23", email="detroix23@gmail.com" }
@@ -21,7 +21,7 @@ license = "CC-BY-4.0"
 license-files = ["LICENSE.md"]
 
 [project.urls]
-Repository = "https://github.com/Detroix23/"
+Repository = "https://github.com/Detroix23/phypy"
 
 [build-system]
 requires = ["setuptools"]
