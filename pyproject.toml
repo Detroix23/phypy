@@ -6,7 +6,7 @@ authors = [
     { name="Detroix23", email="detroix23@gmail.com" }
 ]
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 classifiers = [
     "Programming Language :: Python :: 3",
     "Operating System :: OS Independent",
@@ -26,3 +26,8 @@ Repository = "https://github.com/Detroix23/phypy"
 [build-system]
 requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]

@@ -3,6 +3,9 @@ README.md
 pyproject.toml
 src/differentiation/__init__.py
 src/differentiation/__main__.py
+src/differentiation/euler.py
+src/differentiation/plotting.py
+src/differentiation/structures.py
 src/phypy_detroix23.egg-info/PKG-INFO
 src/phypy_detroix23.egg-info/SOURCES.txt
 src/phypy_detroix23.egg-info/dependency_links.txt

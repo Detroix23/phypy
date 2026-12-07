@@ -3,8 +3,10 @@
 src/differentiation/__main__.py
 """
 import numpy
-from differentiation.structures import RealMatrix, real, constant, matrix_get_column, polynomial
+
 from differentiation import euler, plotting
+from differentiation.structures import constant, real
+
 
 def main() -> None:
     """
@@ -12,7 +14,8 @@ def main() -> None:
     """    
     print("# Phypy : differentiation.")
 
-    s1: RealMatrix = euler.solve(
+    '''
+    euler.Euler(
         de=[
             polynomial(numpy.array([1])), 
             lambda x: numpy.absolute(x), 
@@ -22,16 +25,17 @@ def main() -> None:
         p=300,
         dt=real(0.1),
         df0dt=numpy.array(list(map(real, [1.0, 3.0])))
-    )
-    print("## Results.")
-
-    print("Final matrix : ")
-    print(s1[1:5])
-    print("  ...  ")
-    print(s1[-5:])
-
-    plotting.plot(real(-15), real(0.1), matrix_get_column(s1, -1))
-    plotting.show()
+    ).solve().plot()
+    '''
     
+    euler.Euler(
+        de=[constant(real(2)), constant(real(2)), constant(real(-5)), constant(real(0))],
+        x0=real(-15),
+        p=300,
+        dt=real(0.1),
+        df0dt=numpy.array(list(map(real, [2.0, 2.0])))
+    ).solve().plot_all()
+    
+    plotting.show()
 
 main()

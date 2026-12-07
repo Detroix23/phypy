@@ -2,10 +2,10 @@
 # Phypy : differentiation.
 src/differentiation/structures.py
 """
-from typing import Callable, TypeVar, Sequence
+from collections.abc import Callable, Sequence
+from typing import TypeVar
 
 import numpy
-
 
 TRY_EXCEPT_TYPE = TypeVar("TRY_EXCEPT_TYPE")
 def try_except[TRY_EXCEPT_TYPE](
@@ -25,7 +25,7 @@ def try_except[TRY_EXCEPT_TYPE](
         return failure(received)    # type: ignore
 
 Real = numpy.float64
-def real(x: Real | float | int) -> Real:
+def real(x: Real | float) -> Real:
     return numpy.float64(x)
 
 RealFunction = Callable[[Real], Real]
@@ -47,9 +47,9 @@ DifferentialEquation = list[RealFunction]
 ```
 """ 
 
-def constant(x: Real) -> RealFunction:
+def constant(x: Real | float) -> RealFunction:
     """ Creates a constant function returning `x`. """
-    return lambda _: x
+    return lambda _: real(x)
 
 def polynomial(a: RealSequence) -> RealFunction:
     """ 
@@ -61,7 +61,6 @@ def polynomial(a: RealSequence) -> RealFunction:
         [a[i] * (x ** (len(a) - i)) for i in range(len(a))],
         start=real(0),
     )
-
 
 def matrix_get_column(m: RealMatrix, j: int) -> RealSequence:
     return numpy.array([m[i][j] for i in range(len(m))])
